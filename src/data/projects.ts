@@ -517,11 +517,11 @@ const projectCatalog: Project[] = [
     slug: "nurtory",
     title: "Nurtory",
     shortDescription:
-      "A Nurtory dashboard for pregnancy and early childhood, from vitamins and kicks to feeding, pumping, diapers, and growth.",
+      "A Nurtory web dashboard for pregnancy and early childhood, from vitamins and kicks to feeding, pumping, diapers, and growth.",
     overview:
-      "Nurtory keeps a child's story from pregnancy through the early years. During pregnancy it stores the baby's profile and due date, then tracks daily vitamins, a Baby Plus listening program, kick counts, and water intake. After birth it logs feeding, pumping, diapers, sleep, and growth for weight, height, and head circumference, with extra notes for solids, medicine, toilet training, and milestones.",
+      "Nurtory is the web dashboard that keeps a child's story from pregnancy through the early years. During pregnancy it stores the baby's profile and due date, then tracks daily vitamins, a Baby Plus listening program, kick counts, and water intake. After birth it logs feeding, pumping, diapers, sleep, and growth for weight, height, and head circumference, with extra notes for solids, medicine, toilet training, and milestones.",
     domain: "Health / Pregnancy and Child Care",
-    role: "Frontend Engineer - Nurtory pregnancy and child-care dashboard",
+    role: "Frontend Engineer - Nurtory pregnancy and child-care web dashboard",
     context:
       "Parents needed one place to follow daily pregnancy habits, then keep logging feeding, pumping, diapers, sleep, and growth after the baby arrives.",
     challenge:
@@ -553,59 +553,59 @@ const projectCatalog: Project[] = [
     platform: "web",
     showcaseImages: [
       {
-        src: "/projects/baby-monitor-dashboard/02-showcase.webp",
+        src: "/projects/nurtory/02-showcase.webp",
         alt: "Nurtory pregnancy home for saving the baby's name, gender, and due date",
       },
       {
-        src: "/projects/baby-monitor-dashboard/03-showcase.webp",
+        src: "/projects/nurtory/03-showcase.webp",
         alt: "Nurtory pregnancy dashboard with Baby Plus, vitamins, kicks, and water intake",
       },
       {
-        src: "/projects/baby-monitor-dashboard/04-showcase.webp",
+        src: "/projects/nurtory/04-showcase.webp",
         alt: "Nurtory daily vitamin list with today's checklist",
       },
       {
-        src: "/projects/baby-monitor-dashboard/05-showcase.webp",
+        src: "/projects/nurtory/05-showcase.webp",
         alt: "Nurtory Baby Plus listening program with overall progress",
       },
       {
-        src: "/projects/baby-monitor-dashboard/06-showcase.webp",
+        src: "/projects/nurtory/06-showcase.webp",
         alt: "Nurtory water intake log with a daily summary against a 2.1 to 3 liter target",
       },
       {
-        src: "/projects/baby-monitor-dashboard/07-showcase.webp",
+        src: "/projects/nurtory/07-showcase.webp",
         alt: "Nurtory kick counter for logging a kick now or adding one manually",
       },
       {
-        src: "/projects/baby-monitor-dashboard/08-showcase.webp",
+        src: "/projects/nurtory/08-showcase.webp",
         alt: "Nurtory child home with profile, measurements, and today's feeding, pumping, diaper, and sleep totals",
       },
       {
-        src: "/projects/baby-monitor-dashboard/09-showcase.webp",
+        src: "/projects/nurtory/09-showcase.webp",
         alt: "Nurtory feeding form for breastfeeding, bottle, or formula, with side and duration",
       },
       {
-        src: "/projects/baby-monitor-dashboard/10-showcase.webp",
+        src: "/projects/nurtory/10-showcase.webp",
         alt: "Nurtory daily activity history filtered across feeding, pumping, diapers, and sleep",
       },
       {
-        src: "/projects/baby-monitor-dashboard/11-showcase.webp",
+        src: "/projects/nurtory/11-showcase.webp",
         alt: "Nurtory extra logs for sleep, solids, medicine, toilet training, family meals, and milestones",
       },
       {
-        src: "/projects/baby-monitor-dashboard/12-showcase.webp",
+        src: "/projects/nurtory/12-showcase.webp",
         alt: "Nurtory feeding summary with today's totals and a calendar history",
       },
       {
-        src: "/projects/baby-monitor-dashboard/13-showcase.webp",
+        src: "/projects/nurtory/13-showcase.webp",
         alt: "Nurtory diaper summary for pee and poop, with a daily history",
       },
       {
-        src: "/projects/baby-monitor-dashboard/14-showcase.webp",
+        src: "/projects/nurtory/14-showcase.webp",
         alt: "Nurtory pumping summary with session count and volume",
       },
       {
-        src: "/projects/baby-monitor-dashboard/15-showcase.webp",
+        src: "/projects/nurtory/15-showcase.webp",
         alt: "Nurtory growth summary for weight, height, and head circumference, with a form to add a measurement",
       },
     ],
@@ -785,7 +785,7 @@ const projectCatalog: Project[] = [
         alt: "Maybank Finance App - Revamp to V2 showcase screenshot 1",
       },
     ],
-    order: 4,
+    order: 6,
   },
   {
     id: "maybank-vospay-loan-app",
@@ -830,7 +830,128 @@ const projectCatalog: Project[] = [
         alt: "Vospay - Loan Apps Internal Maybank showcase screenshot 1",
       },
     ],
-    order: 5,
+    order: 7,
+  },
+  {
+    id: "nurtory-flutter",
+    slug: "nurtory-flutter",
+    title: "Nurtory",
+    shortDescription:
+      "A Flutter mobile companion for Nurtory pregnancy and early childcare tracking across feeding, sleep, growth, and daily logs.",
+    overview:
+      "Nurtory on Flutter brings the pregnancy and early childcare experience to mobile. Parents can log feeding, pumping, diapers, sleep, and growth on the go, with reusable Flutter UI flows designed for fast daily logging and clear summaries.",
+    domain: "Health / Pregnancy and Child Care",
+    role: "Mobile Developer - Nurtory Flutter pregnancy and childcare companion",
+    context:
+      "Parents needed a mobile companion to Nurtory for quick daily logging away from the web dashboard.",
+    challenge:
+      "Keep frequent pregnancy and childcare logs fast on mobile while staying consistent with the Nurtory product experience.",
+    contribution:
+      "Building the Flutter app for pregnancy and early childcare tracking, including reusable logging flows and summary surfaces for parents.",
+    outcomes: [
+      "Bringing Nurtory pregnancy and childcare tracking to iOS and Android with Flutter.",
+      "Designing reusable mobile UI flows for fast daily logging.",
+      "Keeping summaries clear for feeding, sleep, growth, and related childcare activities.",
+    ],
+    technologies: ["Flutter", "Dart"],
+    highlights: [
+      "Building a cross-platform Nurtory companion for pregnancy and early childcare tracking.",
+      "Designing reusable Flutter UI flows for fast daily logging.",
+      "Surfacing clear parent-facing summaries across feeding, sleep, and growth.",
+    ],
+    githubUrl: null,
+    liveUrl: null,
+    status: "in-progress",
+    platform: "mobile",
+    showcaseImages: [],
+    order: 1,
+  },
+  {
+    id: "una-indonesia",
+    slug: "una-indonesia",
+    title: "Una Indonesia",
+    shortDescription:
+      "A digital insurance mobile app for comparing products, managing policies, claims, Asurisan community protection, and online donations.",
+    overview:
+      "Una Indonesia is a cross-platform insurance app built with Angular, Ionic, and Capacitor. It helps individuals, businesses, and communities compare and buy insurance, manage policies and claims digitally, join Asurisan community protection, and donate through Giving.",
+    domain: "InsurTech / Consumer Mobile",
+    role: "Mobile Developer - insurance, Asurisan, and donation flows",
+    context:
+      "Una Darma Indonesia needed a mobile product that made insurance discovery, policy management, community protection, and donations accessible in one app.",
+    challenge:
+      "Deliver coherent insurance commerce, claims, Asurisan, and donation flows across iOS and Android with a shared Ionic codebase.",
+    contribution:
+      "Built Ionic/Angular mobile interfaces for product comparison, policy purchase, claims tracking, Asurisan community protection, and donation features with Capacitor-based delivery.",
+    outcomes: [
+      "Shipped a digital insurance app covering product comparison, purchase, and claims.",
+      "Delivered Asurisan community protection and Giving donation features for SME and community users.",
+      "Supported cross-platform delivery with Ionic, Capacitor, and REST API integrations.",
+    ],
+    technologies: [
+      "Angular",
+      "Ionic",
+      "TypeScript",
+      "RxJS",
+      "REST API",
+      "Capacitor",
+      "GitLab",
+    ],
+    highlights: [
+      "Built digital insurance flows for product comparison, policy purchase, and claims.",
+      "Delivered Asurisan and donation features for SME and community users.",
+      "Shipped cross-platform iOS/Android delivery with Ionic and Capacitor.",
+    ],
+    githubUrl: null,
+    liveUrl:
+      "https://play.google.com/store/apps/details?id=com.asurisan.una",
+    status: "completed",
+    platform: "mobile",
+    showcaseImages: [],
+    order: 2,
+  },
+  {
+    id: "edot-superapp",
+    slug: "edot-superapp",
+    title: "eDOT SuperApp",
+    shortDescription:
+      "A React Native multi-service SuperApp combining eChat messaging, eShop social commerce, and shared digital services.",
+    overview:
+      "eDOT SuperApp is a cross-platform multi-service mobile platform that brings messaging, social commerce, and shared digital services into one experience. Work covered eChat, eShop store management for business and personal sellers, SSO across services, social networking features, and performance/stability improvements with Redux and GraphQL.",
+    domain: "Consumer SuperApp / Social Commerce",
+    role: "Mobile Developer - SuperApp modules, SSO, and performance",
+    context:
+      "eDOT needed a single mobile SuperApp so users could chat, sell, shop, and access digital services without jumping between separate products.",
+    challenge:
+      "Keep multi-service modules coherent while improving authentication continuity, seller workflows, and runtime performance at scale.",
+    contribution:
+      "Contributed to eChat, eShop, and shared digital services; implemented SSO and centralized account management; added social posting, following, and media sharing; and optimized Redux/GraphQL query handling with stronger error handling.",
+    outcomes: [
+      "Enabled business and personal users to create and manage stores inside the eShop module.",
+      "Implemented SSO authentication and centralized account management for seamless cross-service access.",
+      "Reduced average load time by 30% and increased app stability by 35% through state, query, and error-handling improvements.",
+    ],
+    technologies: [
+      "React Native",
+      "TypeScript",
+      "Redux",
+      "GraphQL",
+      "Axios",
+      "OAuth 2.0",
+      "JWT",
+      "React Navigation",
+      "Git",
+    ],
+    highlights: [
+      "Contributed to eDOT SuperApp across eChat, eShop, and shared digital services.",
+      "Implemented SSO and centralized account management for seamless cross-service access.",
+      "Optimized Redux and GraphQL handling to cut load time by 30% and raise stability by 35%.",
+    ],
+    githubUrl: null,
+    liveUrl: null,
+    status: "completed",
+    platform: "mobile",
+    showcaseImages: [],
+    order: 3,
   },
   {
     id: "masjidqu",
@@ -871,7 +992,8 @@ const projectCatalog: Project[] = [
       "Supported Qibla compass and digital infaq donation flows in React Native.",
     ],
     githubUrl: null,
-    liveUrl: "https://www.masjidqu.com",
+    liveUrl:
+      "https://play.google.com/store/apps/details?id=com.namea.masjidqu",
     status: "completed",
     platform: "mobile",
     showcaseImages: [
@@ -884,7 +1006,7 @@ const projectCatalog: Project[] = [
         alt: "Masjidqu prayer times and mosque discovery app showcase screenshot 2",
       },
     ],
-    order: 1,
+    order: 4,
   },
   {
     id: "video-call-apps",
@@ -928,7 +1050,7 @@ const projectCatalog: Project[] = [
     status: "completed",
     platform: "mobile",
     showcaseImages: [],
-    order: 2,
+    order: 5,
   },
   {
     id: "master-owner-app",
@@ -971,7 +1093,7 @@ const projectCatalog: Project[] = [
     status: "completed",
     platform: "mobile",
     showcaseImages: [],
-    order: 3,
+    order: 8,
   },
   {
     id: "wallet-disbursement-service",
